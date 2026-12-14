@@ -1,0 +1,137 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "kind": "page",
+    "template": "template-2",
+    "noindex": false,
+    "snapshot": "pages/home.html",
+    "foundBy": [
+      "sitemap",
+      "rest",
+      "crawl"
+    ]
+  },
+  {
+    "path": "/about/",
+    "status": 200,
+    "kind": "page",
+    "template": "template-3",
+    "noindex": false,
+    "snapshot": "pages/about.html",
+    "foundBy": [
+      "sitemap",
+      "rest",
+      "crawl"
+    ]
+  },
+  {
+    "path": "/contact/",
+    "status": 200,
+    "kind": "page",
+    "template": "template-4",
+    "noindex": false,
+    "snapshot": "pages/contact.html",
+    "foundBy": [
+      "sitemap",
+      "rest",
+      "crawl"
+    ]
+  },
+  {
+    "path": "/project/a-design-for-saas-styliamo-business-management-platform/",
+    "status": 200,
+    "kind": "page",
+    "template": "template-1",
+    "noindex": false,
+    "snapshot": "pages/project__a-design-for-saas-styliamo-business-management-platform.html",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "path": "/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+    "status": 200,
+    "kind": "page",
+    "template": "template-1",
+    "noindex": false,
+    "snapshot": "pages/project__mobile-app-ar-camera-for-fashion-and-leisure-styliamo.html",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "path": "/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+    "status": 200,
+    "kind": "page",
+    "template": "template-1",
+    "noindex": false,
+    "snapshot": "pages/project__prints-design-for-asia-pacific-association-for-international-education-university-of-cologne.html",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "path": "/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+    "status": 200,
+    "kind": "page",
+    "template": "template-1",
+    "noindex": false,
+    "snapshot": "pages/project__stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system.html",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "path": "/project/the-aldi-points-retail-ux/",
+    "status": 200,
+    "kind": "page",
+    "template": "template-1",
+    "noindex": false,
+    "snapshot": "pages/project__the-aldi-points-retail-ux.html",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "path": "/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+    "status": 200,
+    "kind": "page",
+    "template": "template-1",
+    "noindex": false,
+    "snapshot": "pages/project__ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests.html",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "path": "/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+    "status": 200,
+    "kind": "page",
+    "template": "template-1",
+    "noindex": false,
+    "snapshot": "pages/project__visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office.html",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "path": "/project/website-redesign-for-10xdna-franke-thelen/",
+    "status": 200,
+    "kind": "page",
+    "template": "template-1",
+    "noindex": false,
+    "snapshot": "pages/project__website-redesign-for-10xdna-franke-thelen.html",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  }
+]

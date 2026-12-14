@@ -38,7 +38,10 @@ const decode = (path) => {
     return path;
   }
 };
-const trim = (path) => decode(String(path).split(/[?#]/)[0]).replace(/^\/+|\/+$/g, '');
+// Duplicate separators in a URL path resolve to one filesystem separator on GitHub Pages' static
+// file server. Normalize after decoding so malformed WordPress links such as /a//b/ map to a path
+// the filesystem can actually hold.
+const trim = (path) => decode(String(path).split(/[?#]/)[0]).replace(/^\/+|\/+$/g, '').replace(/\/+/g, '/');
 
 // The dist-relative files that may serve a page path, the build's main layout first.
 export function pageFiles(path, format = 'directory') {

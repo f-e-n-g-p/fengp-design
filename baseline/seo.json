@@ -1,0 +1,1048 @@
+{
+  "/": {
+    "title": "Work - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "og": {
+      "locale": "en_US",
+      "type": "website",
+      "title": "Work - FENGP",
+      "url": "https://fengp.design/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/",
+            "url": "https://fengp.design/",
+            "name": "Work - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-06T12:31:58+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ]
+  },
+  "/about/": {
+    "title": "About - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/about/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "About - FENGP",
+      "url": "https://fengp.design/about/",
+      "site_name": "FENGP",
+      "image": "https://fengp.design/wp-content/uploads/2023/12/IMG_1564-2-2.png"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/about/",
+            "url": "https://fengp.design/about/",
+            "name": "About - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://fengp.design/about/#primaryimage"
+            },
+            "image": {
+              "@id": "https://fengp.design/about/#primaryimage"
+            },
+            "thumbnailUrl": "https://fengp.design/wp-content/uploads/2023/12/IMG_1564-2-2.png",
+            "datePublished": "2023-12-06T12:26:22+00:00",
+            "dateModified": "2026-05-24T17:43:17+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/about/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/about/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://fengp.design/about/#primaryimage",
+            "url": "https://fengp.design/wp-content/uploads/2023/12/IMG_1564-2-2.png",
+            "contentUrl": "https://fengp.design/wp-content/uploads/2023/12/IMG_1564-2-2.png",
+            "width": 1392,
+            "height": 772
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/about/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "About"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ]
+  },
+  "/contact/": {
+    "title": "Contact - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/contact/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "Contact - FENGP",
+      "url": "https://fengp.design/contact/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/contact/",
+            "url": "https://fengp.design/contact/",
+            "name": "Contact - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-06T12:26:22+00:00",
+            "dateModified": "2026-12-13T14:05:21+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/contact/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/contact/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/contact/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Contact"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ]
+  },
+  "/project/a-design-for-saas-styliamo-business-management-platform/": {
+    "title": "Styliamo Management Tool - FENGPFENGP",
+    "description": "A UIUX design project for company's business clients website: AI-Powered Print-on-Demand Platform for Manufacturers",
+    "canonical": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "Styliamo Management Tool - FENGP",
+      "description": "A UIUX design project for company's business clients website: AI-Powered Print-on-Demand Platform for Manufacturers",
+      "url": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "label1": "Est. reading time",
+      "data1": "1 minute"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/",
+            "url": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/",
+            "name": "Styliamo Management Tool - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-06T12:31:59+00:00",
+            "dateModified": "2023-12-11T17:54:16+00:00",
+            "description": "A UIUX design project for company's business clients website: AI-Powered Print-on-Demand Platform for Manufacturers",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Styliamo Management Tool"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ]
+  },
+  "/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/": {
+    "title": "AR camera - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "AR camera - FENGP",
+      "description": "Embark on a journey of innovation as I unveil the project – a brief yet impactful venture into the world of camera UI design. In this concise exploration, I’ve meticulously crafted an augmented reality camera interface that promises a seamless and intuitive experience.",
+      "url": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+            "url": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+            "name": "AR camera - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-06T12:32:20+00:00",
+            "dateModified": "2023-12-11T17:51:22+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "AR camera"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ]
+  },
+  "/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/": {
+    "title": "APAIE - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "APAIE - FENGP",
+      "description": "The University of Cologne’s International Office actively participated in the Asia-Pacific Association for International Education, aiming to boost its global influence and recognition. The core values of internationalism, modernity, and transparency serve as the bedrock for guiding all visual elements, shaping a narrative that resonates across diverse audiences.",
+      "url": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+            "url": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+            "name": "APAIE - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-11T22:55:25+00:00",
+            "dateModified": "2023-12-29T12:53:25+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "APAIE"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ]
+  },
+  "/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/": {
+    "title": "Stellantis/Groupe PSA - FENGPFENGP",
+    "description": "The automotive HMI design for Stellantis, formerly named as Groupe PSA, PSA Peugeot Citroën. Implementing new V2X features into the Design system.",
+    "canonical": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "Stellantis/Groupe PSA - FENGP",
+      "description": "The automotive HMI design for Stellantis, formerly named as Groupe PSA, PSA Peugeot Citroën. Implementing new V2X features into the Design system.",
+      "url": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "label1": "Est. reading time",
+      "data1": "1 minute"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+            "url": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+            "name": "Stellantis/Groupe PSA - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-06T12:32:11+00:00",
+            "dateModified": "2023-12-11T19:47:57+00:00",
+            "description": "The automotive HMI design for Stellantis, formerly named as Groupe PSA, PSA Peugeot Citroën. Implementing new V2X features into the Design system.",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Stellantis/Groupe PSA"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ]
+  },
+  "/project/the-aldi-points-retail-ux/": {
+    "title": "The ALDI Points - FENGPFENGP",
+    "description": "Designing clearer reward UX interactions and improving activation behavior within ALDI Nord’s loyalty ecosystem.",
+    "canonical": "https://fengp.design/project/the-aldi-points-retail-ux/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "The ALDI Points - FENGP",
+      "description": "Designing clearer reward UX interactions and improving activation behavior within ALDI Nord’s loyalty ecosystem.",
+      "url": "https://fengp.design/project/the-aldi-points-retail-ux/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "label1": "Est. reading time",
+      "data1": "1 minute"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/the-aldi-points-retail-ux/",
+            "url": "https://fengp.design/project/the-aldi-points-retail-ux/",
+            "name": "The ALDI Points - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2026-05-24T18:33:18+00:00",
+            "dateModified": "2026-05-24T19:27:17+00:00",
+            "description": "Designing clearer reward UX interactions and improving activation behavior within ALDI Nord’s loyalty ecosystem.",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/the-aldi-points-retail-ux/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/the-aldi-points-retail-ux/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/the-aldi-points-retail-ux/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "The ALDI Points"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ]
+  },
+  "/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/": {
+    "title": "UX in Motion - EV HMI - FENGPFENGP",
+    "description": "A research-based design project that investigates motion-visual attention relationship to bridge design gaps in Automotive design system",
+    "canonical": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "UX in Motion - EV HMI - FENGP",
+      "description": "A research-based design project that investigates motion-visual attention relationship to bridge design gaps in Automotive design system",
+      "url": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "label1": "Est. reading time",
+      "data1": "1 minute"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+            "url": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+            "name": "UX in Motion - EV HMI - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-06T12:32:12+00:00",
+            "dateModified": "2026-02-14T18:33:22+00:00",
+            "description": "A research-based design project that investigates motion-visual attention relationship to bridge design gaps in Automotive design system",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "UX in Motion &#8211; EV HMI"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ]
+  },
+  "/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/": {
+    "title": "University of Cologne - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "University of Cologne - FENGP",
+      "description": "The project Cologne Summer Schools is situated at Division International Affairs of the University of Cologne and coordinates Winter, Spring and Summer Schools taking place at the Unviersity of Cologne and abroad. Taking the idea of cultural dynamic, i created the posts together with their animated posts for both offline and online publications.",
+      "url": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+            "url": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+            "name": "University of Cologne - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-11T18:30:37+00:00",
+            "dateModified": "2023-12-11T23:13:21+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "University of Cologne"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ]
+  },
+  "/project/website-redesign-for-10xdna-franke-thelen/": {
+    "title": "Venture Capital - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "Venture Capital - FENGP",
+      "description": "The 10xDNA Capital Partners GmbH is an investment team initiated by Frank Thelen with a focus on disruptive technologies. I was asked to initiate a redesign for their website. Its previous website did not reflect its forward-thinking nature and future goals. As it enters its next phase, there were specific shifts to manage. In addition […]",
+      "url": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/",
+            "url": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/",
+            "name": "Venture Capital - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-09T10:40:49+00:00",
+            "dateModified": "2023-12-14T17:54:48+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Venture Capital"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ]
+  }
+}

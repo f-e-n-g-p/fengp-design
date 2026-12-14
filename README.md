@@ -1,29 +1,23 @@
-# FENGP
+# FENGP portfolio
 
-This site was converted with astro-conversion-kit: a static Astro rebuild of https://fengp.design.
-Scaffolded on 2026-12-14; hosted on cloudflare.
+Static Astro rebuild of [fengp.design](https://fengp.design), published to GitHub Pages from
+`main` with GitHub Actions. The WordPress site is the source capture; WordPress admin editing is
+not part of this deployment. To change the site, edit the Astro source or captured content and
+publish a GitHub change.
 
-Requires Node 22.23.4 or newer (`nvm use`), then `npm install`.
+Requires Node 24.22.1 and npm. Run `npm ci`, then `npm run dev` for a local preview or `npm run
+build` to create the production site in `dist/`. The build emits static redirect pages for old
+paths, maps WordPress `?p=` shortlinks in the homepage, and generates the captured sitemap
+filenames from the 11 current public pages.
 
-| Script | What it does |
-| --- | --- |
-| `npm run dev` | Local dev server |
-| `npm run build` | Static build into `dist/` |
-| `npm run preview` | Serve `dist/` locally |
-| `npm test` | Unit tests under `test/` |
-| `npm run baseline` | Build `baseline/` from `capture/` |
-| `npm run links:exceptions` | Add the WordPress API and broken-on-live link exceptions to `exceptions.json` |
-| `npm run assets:copy` | Copy captured scripts, fonts, icons and media outside the media prefix to `public/` |
-| `npm run verify` | Run every parity gate against `dist/` |
-| `npm run verify:proposals` | Gates with approved-pending proposals switched on |
-| `npm run verify:release` | Gates for the indexable launch build |
-| `npm run redirects:build` | Generate host redirect rules from `redirects.csv` |
-| `npm run verify:live` | Check the live host after launch |
-| `npm run review:shoot` | Screenshot live and local pages at 390, 768 and 1440 px |
-| `npm run review:diff` | Pixel diff of the screenshots |
-| `npm run review:styles` | Computed-style comparison |
-| `npm run review:sheet` | Contact sheet of the review |
-| `npm run review:check` | Re-reads every diff and style result; exits 1 if any row fails |
-| `npm run review:serve` | Serve `dist/` with vercel.json applied, for the visual review |
+GitHub Pages is available at no charge for a public repository. The published output currently
+includes about 266 MB of referenced images and videos. DNS for `fengp.design` and the custom-domain
+setting in the repository's Pages settings must be updated by the domain owner before Bluehost
+hosting ends. See [docs/LAUNCH.md](docs/LAUNCH.md).
 
-See `AGENTS.md` for the working rules and `docs/LAUNCH.md` for launch steps.
+The conversion kit's route, SEO, media, scripts, links and sitemap tools are retained in `scripts/`.
+Run `npm run verify:github-pages` to check the static redirect documents and the parity gates that
+GitHub Pages can support; response headers are not configurable on this host. `npm run redirects:build`
+emits static redirect documents plus an empty `_redirects` placeholder for the kit's local gates.
+GitHub Pages does not interpret `_redirects`, and the documents cannot return the original 301/302
+status codes. Visual screenshot review still requires a browser environment that can run Chromium.

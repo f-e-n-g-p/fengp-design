@@ -1,0 +1,252 @@
+[
+  {
+    "from": "/?p=137",
+    "to": "/project/website-redesign-for-10xdna-franke-thelen/",
+    "status": 301,
+    "source": "shortlink",
+    "verified": false
+  },
+  {
+    "from": "/?p=185",
+    "to": "/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+    "status": 301,
+    "source": "shortlink",
+    "verified": false
+  },
+  {
+    "from": "/?p=20",
+    "to": "/project/a-design-for-saas-styliamo-business-management-platform/",
+    "status": 301,
+    "source": "shortlink",
+    "verified": false
+  },
+  {
+    "from": "/?p=204",
+    "to": "/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+    "status": 301,
+    "source": "shortlink",
+    "verified": false
+  },
+  {
+    "from": "/?p=243",
+    "to": "/project/the-aldi-points-retail-ux/",
+    "status": 301,
+    "source": "shortlink",
+    "verified": false
+  },
+  {
+    "from": "/?p=27",
+    "to": "/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+    "status": 301,
+    "source": "shortlink",
+    "verified": false
+  },
+  {
+    "from": "/?p=29",
+    "to": "/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+    "status": 301,
+    "source": "shortlink",
+    "verified": false
+  },
+  {
+    "from": "/?p=35",
+    "to": "/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+    "status": 301,
+    "source": "shortlink",
+    "verified": false
+  },
+  {
+    "from": "/?p=6",
+    "to": "/about/",
+    "status": 301,
+    "source": "shortlink",
+    "verified": false
+  },
+  {
+    "from": "/?p=7",
+    "to": "/contact/",
+    "status": 301,
+    "source": "shortlink",
+    "verified": false
+  },
+  {
+    "from": "/author/nqfzsrmy/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/category/uncategorized/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/contact/%22//www.instagram.com/f.e.n.g.p.design/%22%22",
+    "to": "/",
+    "status": 301,
+    "source": "crawl"
+  },
+  {
+    "from": "/contact/%22/www.instagram.com/f.e.n.g.p.design/",
+    "to": "/",
+    "status": 301,
+    "source": "crawl"
+  },
+  {
+    "from": "/contact/%22//www.linkedin.com/in/fengping/%22%22",
+    "to": "/",
+    "status": 301,
+    "source": "crawl"
+  },
+  {
+    "from": "/contact/%22/www.linkedin.com/in/fengping/",
+    "to": "/",
+    "status": 301,
+    "source": "crawl"
+  },
+  {
+    "from": "/hello-world/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/industry/ai/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/industry/artsculture/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/industry/automotive/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/industry/business/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/industry/fashion-beauty/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/industry/food-drink/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/industry/hospitality-leisure/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/industry/manufacture/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/industry/media-entertainment/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/industry/publishing/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/industry/retail/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/industry/tech/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/project/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/service/brand-identity/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/service/campaigns/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/service/design-system/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/service/digital-design/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/service/editorial-design/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/service/motion-graphics/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/service/prototyping/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/service/typography/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/service/uiux/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  },
+  {
+    "from": "/service/web-design/",
+    "to": "/",
+    "status": 302,
+    "source": "sitemap"
+  }
+]

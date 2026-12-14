@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://fengp.design/author-sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://fengp.design/category-sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://fengp.design/industry-sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://fengp.design/page-sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://fengp.design/post-sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://fengp.design/project-sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://fengp.design/service-sitemap.xml</loc></sitemap>
+</sitemapindex>

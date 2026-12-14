@@ -1,0 +1,70 @@
+[
+  {
+    "href": "https://fengp.design/wp-content/themes/heystudio-1/style.css",
+    "file": "css/1.css",
+    "pages": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/project/a-design-for-saas-styliamo-business-management-platform/",
+      "/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+      "/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+      "/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+      "/project/the-aldi-points-retail-ux/",
+      "/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+      "/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+      "/project/website-redesign-for-10xdna-franke-thelen/"
+    ]
+  },
+  {
+    "href": "https://fengp.design/wp-content/themes/heystudio-1/hovers.css",
+    "file": "css/2.css",
+    "pages": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/project/a-design-for-saas-styliamo-business-management-platform/",
+      "/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+      "/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+      "/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+      "/project/the-aldi-points-retail-ux/",
+      "/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+      "/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+      "/project/website-redesign-for-10xdna-franke-thelen/"
+    ]
+  },
+  {
+    "href": "https://fengp.design/wp-content/themes/heystudio-1/mobile.css",
+    "file": "css/3.css",
+    "pages": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/project/a-design-for-saas-styliamo-business-management-platform/",
+      "/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+      "/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+      "/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+      "/project/the-aldi-points-retail-ux/",
+      "/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+      "/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+      "/project/website-redesign-for-10xdna-franke-thelen/"
+    ]
+  },
+  {
+    "href": "https://fengp.design/wp-content/themes/heystudio-1/css/swiper-bundle.min.css",
+    "file": "css/4.css",
+    "pages": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/project/a-design-for-saas-styliamo-business-management-platform/",
+      "/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+      "/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+      "/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+      "/project/the-aldi-points-retail-ux/",
+      "/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+      "/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+      "/project/website-redesign-for-10xdna-franke-thelen/"
+    ]
+  }
+]

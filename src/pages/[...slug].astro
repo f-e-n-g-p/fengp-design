@@ -1,0 +1,56 @@
+---
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { INDEXABLE, ORIGIN } from '../lib/site.mjs';
+
+export function getStaticPaths() {
+  const routes = JSON.parse(readFileSync(join(process.cwd(), 'baseline/routes.json'), 'utf8'));
+  return routes
+    .filter((route) => route.status === 200 && route.kind === 'page' && route.snapshot)
+    .map((route) => ({
+      params: { slug: route.path === '/' ? undefined : route.path.replace(/^\//, '').replace(/\/$/, '') },
+      props: { path: route.path, snapshot: route.snapshot },
+    }));
+}
+
+const { path, snapshot } = Astro.props;
+const captured = readFileSync(join(process.cwd(), 'capture', snapshot), 'utf8');
+const toLocalAsset = (value) => value.replace(/(?:https?:)?\/\/(?:www\.)?fengp\.design(?=\/)/gi, '');
+const assetAttrs = new Set(['src', 'srcset', 'poster', 'bk_image', 'video_url', 'data-src', 'data-lazy-src', 'data-original', 'data-bg', 'data-large_image']);
+const resourceLinks = /(?:stylesheet|icon|preload|prefetch|modulepreload|manifest|apple-touch-icon)/i;
+
+function rewriteTag(tag) {
+  const isLink = /^<link\b/i.test(tag);
+  const rel = tag.match(/\brel\s*=\s*(["'])(.*?)\1/i)?.[2] ?? '';
+  const isMedia = /^<(?:img|script|source|video|audio|iframe|input|image)\b/i.test(tag);
+  const isTileImage = /^<meta\b/i.test(tag) && /\bname\s*=\s*(["'])msapplication-TileImage\1/i.test(tag);
+  if (!isMedia && !(isLink && resourceLinks.test(rel)) && !isTileImage) return tag;
+  return tag.replace(/\b([\w:-]+)\s*=\s*(["'])(.*?)\2/gi, (whole, name, quote, value) => {
+    if (!assetAttrs.has(name.toLowerCase()) && !(isLink && name.toLowerCase() === 'href') && !(isTileImage && name.toLowerCase() === 'content')) return whole;
+    return `${name}=${quote}${toLocalAsset(value)}${quote}`;
+  });
+}
+
+let html = captured.replace(/<(?:img|script|source|video|audio|iframe|input|image|link)\b[^>]*>/gi, rewriteTag);
+html = html.replace(/(style\s*=\s*(["']))([\s\S]*?)(\2)/gi, (_all, start, _quote, value, end) => `${start}${toLocalAsset(value)}${end}`);
+html = html.replace(/(<style\b[^>]*>[\s\S]*?<\/style>)/gi, (block) => toLocalAsset(block));
+
+if (!INDEXABLE) {
+  const robots = /<meta\b(?=[^>]*\bname\s*=\s*(["'])robots\1)[^>]*>/i;
+  if (robots.test(html)) {
+    html = html.replace(robots, (tag) => tag.replace(/\bcontent\s*=\s*(["']).*?\1/i, 'content="noindex, nofollow"'));
+  } else {
+    html = html.replace(/<head\b[^>]*>/i, (head) => `${head}\n<meta name="robots" content="noindex, nofollow">`);
+  }
+}
+
+if (path === '/') {
+  const redirects = JSON.parse(readFileSync(join(process.cwd(), 'baseline/redirects.json'), 'utf8'));
+  const shortlinks = Object.fromEntries(redirects
+    .filter((entry) => entry.from.startsWith('/?p='))
+    .map((entry) => [new URL(entry.from, ORIGIN).searchParams.get('p'), entry.to]));
+  const script = `<script>(()=>{const target=${JSON.stringify(shortlinks)}[new URLSearchParams(location.search).get('p')];if(target)location.replace(target)})();</script>`;
+  html = html.replace(/<\/body>/i, `${script}</body>`);
+}
+---
+<Fragment set:html={html} />

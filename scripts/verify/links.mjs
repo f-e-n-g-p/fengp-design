@@ -76,12 +76,13 @@ export function pageUrls(html) {
 
 // null when href resolves, otherwise the failure's expected value.
 export function resolveLink(url, { present, format, redirectSources, mediaPaths }) {
-  const path = decode(url.pathname);
+  // GitHub Pages serves paths from a filesystem; repeated separators resolve to one path there.
+  const path = decode(url.pathname).replace(/\/+/g, '/');
   const rel = path.replace(/^\/+/, '');
   if (url.search && redirectSources.has(`${path}${url.search}`)) return null;
+  if (redirectSources.has(path) || mediaPaths.has(path)) return null;
   const isPage = (p) => pageFiles(p, format).some((c) => present.has(c)) || feedFiles(p).some((c) => present.has(c));
   if (format === 'directory' && !path.endsWith('/') && !present.has(rel) && isPage(`${path}/`)) return `${path}/`;
-  if (redirectSources.has(path) || mediaPaths.has(path)) return null;
   if (rel && present.has(rel)) return null;
   if ((path.endsWith('/') || format === 'file') && isPage(path)) return null;
   return BROKEN;
@@ -98,7 +99,12 @@ export function checkLinks({ dist, redirects, media, meta, exceptions, origin = 
   const context = {
     present: new Set(files),
     format: pageFormat(files),
-    redirectSources: new Set(redirects.map((r) => decode(r.from))),
+    redirectSources: new Set(redirects.map((r) => {
+      const source = decode(r.from);
+      const queryAt = source.indexOf('?');
+      const path = queryAt < 0 ? source : source.slice(0, queryAt);
+      return `${path.replace(/\/+/g, '/')}${queryAt < 0 ? '' : source.slice(queryAt)}`;
+    })),
     mediaPaths: new Set(media.map((m) => decode(m.path))),
   };
   const base = 'http://links.invalid';

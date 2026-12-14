@@ -4,7 +4,7 @@
   "repo": null,
   "hosting": "github-pages",
   "startedAt": "2026-12-14T13:28:03.695Z",
-  "phase": "plan",
+  "phase": "visual",
   "phases": {
     "intake": {
       "startedAt": "2026-12-14T13:28:03.695Z",
@@ -18,6 +18,31 @@
     },
     "plan": {
       "startedAt": "2026-12-14T13:29:00.813Z",
+      "finishedAt": "2026-12-14T13:36:57.495Z",
+      "result": null
+    },
+    "scaffold": {
+      "startedAt": "2026-12-14T13:36:57.495Z",
+      "finishedAt": "2026-12-14T16:55:18.000Z",
+      "result": null
+    },
+    "baseline": {
+      "startedAt": "2026-12-14T16:55:18.000Z",
+      "finishedAt": "2026-12-14T16:55:20.164Z",
+      "result": null
+    },
+    "build": {
+      "startedAt": "2026-12-14T16:55:20.164Z",
+      "finishedAt": "2026-12-14T16:55:22.184Z",
+      "result": null
+    },
+    "gates": {
+      "startedAt": "2026-12-14T16:55:22.184Z",
+      "finishedAt": "2026-12-14T16:55:24.941Z",
+      "result": null
+    },
+    "visual": {
+      "startedAt": "2026-12-14T16:55:24.941Z",
       "finishedAt": null,
       "result": null
     }
@@ -31,10 +56,114 @@
       "reason": "User requested GitHub as replacement host; public portfolio can be served as static Astro output with custom-domain support.",
       "costIfWrong": "Redirect handling and staging are adapted manually because the kit does not automate GitHub Pages.",
       "date": "2026-12-14"
+    },
+    {
+      "id": "d2",
+      "topic": "media",
+      "choice": "repository",
+      "default": "repository under 300 MB",
+      "reason": "146 referenced files total 265.7 MB; original paths preserve image and video URLs.",
+      "costIfWrong": "Larger repo and slower initial clone/build.",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "d3",
+      "topic": "trailing slash",
+      "choice": "always",
+      "default": "always",
+      "reason": "All 10 non-home pages that answered 200 use trailing slashes.",
+      "costIfWrong": "A missed alternate form would need a redirect.",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "d4",
+      "topic": "templates",
+      "choice": "four captured templates",
+      "default": "reproduce captured markup",
+      "reason": "The capture grouped 8 project pages and three unique pages into four templates.",
+      "costIfWrong": "A misclassified template could require a separate page layout.",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "d5",
+      "topic": "CSS coverage",
+      "choice": "keep captured stylesheets whole",
+      "default": "prune by browser coverage",
+      "reason": "Chromium cannot launch in this execution environment; keeping full captured CSS preserves rules without relying on incomplete coverage.",
+      "costIfWrong": "Larger CSS payload; visual parity still needs a browser review.",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "d6",
+      "topic": "malformed email link",
+      "choice": "keep captured markup and document exception",
+      "default": "reproduce live",
+      "reason": "The contact page href contains literal quote entities around the email address; preserving live markup is the parity default.",
+      "costIfWrong": "The malformed link may not open an email client.",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "d7",
+      "topic": "GitHub Pages HTTP redirects",
+      "choice": "serve client redirect pages; no server 3xx",
+      "default": "preserve original status codes",
+      "reason": "GitHub Pages only serves static files; the old paths remain available through meta refresh or the homepage query script.",
+      "costIfWrong": "Search engines receive a 200 or 404 rather than 301/302; redirect equity is weaker.",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "d8",
+      "topic": "duplicate-slash redirect paths",
+      "choice": "normalize duplicate separators in static output",
+      "default": "preserve exact path",
+      "reason": "Two malformed legacy redirect paths contain repeated slashes; static filesystems collapse duplicate separators to one path.",
+      "costIfWrong": "The legacy malformed URL is not preserved byte-for-byte, though it still reaches the captured target.",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "d9",
+      "topic": "GitHub Pages response headers",
+      "choice": "document host-managed headers as not configurable",
+      "default": "ship custom security headers and staging noindex headers",
+      "reason": "GitHub Pages does not read _headers or provide a repository setting for custom HTTP response headers.",
+      "costIfWrong": "Custom security headers cannot be matched, and the conversion kit headers gate remains not covered on this host.",
+      "date": "2026-12-14"
     }
   ],
-  "counts": {},
-  "needsYou": [],
+  "counts": {
+    "pages": 11,
+    "templates": 4,
+    "redirects": 40,
+    "media": 146,
+    "mediaBytes": 278583102
+  },
+  "needsYou": [
+    {
+      "item": "GitHub connection and repository destination",
+      "command": "Connect GitHub in Codex and provide the repository as owner/repository, or run gh auth login locally.",
+      "before": "publish"
+    },
+    {
+      "item": "GitHub Pages settings and merge",
+      "command": "Select GitHub Actions under repository Settings > Pages, then review and merge astro-rebuild into main.",
+      "before": "publish"
+    },
+    {
+      "item": "Visual review",
+      "command": "Run the screenshot comparison from a machine where Chromium can launch, and review the 390, 768 and 1440 pixel captures.",
+      "before": "DNS"
+    },
+    {
+      "item": "Domain and DNS cutover",
+      "command": "Keep the fengp.design registration active; update only the apex and www website records to GitHub Pages before 2026-12-31.",
+      "before": "DNS"
+    },
+    {
+      "item": "Search Console baseline",
+      "command": "Export current Search Console data before DNS moves if a property exists for fengp.design.",
+      "before": "DNS"
+    }
+  ],
   "intake": {
     "forms": {
       "service": "none"
@@ -48,5 +177,6 @@
     "keepPages": [],
     "excludePaths": [],
     "components": false
-  }
+  },
+  "trailingSlash": "always"
 }

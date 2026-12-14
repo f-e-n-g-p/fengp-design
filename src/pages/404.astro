@@ -1,11 +1,13 @@
 ---
-// Replace the body with the live site's 404 markup from capture/.
-import Base from '../layouts/Base.astro';
-import { SITE_NAME } from '../lib/site.mjs';
+import { INDEXABLE } from '../lib/site.mjs';
 ---
-<Base title={`Page not found | ${SITE_NAME}`} robots="noindex">
-  <main>
-    <h1>Page not found</h1>
-    <p><a href="/">Back to the home page</a></p>
-  </main>
-</Base>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    {!INDEXABLE && <meta name="robots" content="noindex,nofollow" />}
+    <meta http-equiv="refresh" content="0;url=/" />
+    <title>Redirecting</title>
+  </head>
+  <body><p><a href="/">Back to the home page</a></p><script>location.replace('/')</script></body>
+</html>

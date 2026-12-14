@@ -14,3 +14,7 @@ node_modules
 /media-cache/
 /.conversion/media-cache/
 .conversion/*.tmp
+.conversion/plan.md
+.conversion/css-coverage.json
+.conversion/css-prune-report.json
+.conversion/static-redirect-files.json

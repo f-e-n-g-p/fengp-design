@@ -1,0 +1,21 @@
+{
+  "routes": 11,
+  "byStatus": {
+    "200": 11
+  },
+  "byTemplate": {
+    "template-1": 8,
+    "template-2": 1,
+    "template-3": 1,
+    "template-4": 1
+  },
+  "redirects": {
+    "crawl": 4,
+    "shortlink": 10,
+    "sitemap": 26
+  },
+  "media": 146,
+  "unreferencedSizes": 574,
+  "forms": 0,
+  "scripts": 0
+}
