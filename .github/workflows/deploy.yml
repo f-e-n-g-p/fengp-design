@@ -1,8 +1,8 @@
-name: Build and deploy to GitHub Pages
+name: Build and deploy fengp.design
 
 on:
   push:
-    branches: [main]
+    branches: [astro-rebuild, main]
   workflow_dispatch:
 
 permissions:
