@@ -1,0 +1,42 @@
+{
+  "origin": "https://fengp.design",
+  "canonicalOrigin": "https://fengp.design",
+  "startedAt": "2026-12-14T13:16:10.332Z",
+  "finishedAt": "2026-12-14T13:17:09.145Z",
+  "options": {
+    "includeQuery": false,
+    "noRest": false,
+    "seeds": [],
+    "exclude": [],
+    "verifyShortlinks": false,
+    "noWayback": false
+  },
+  "discoveryErrors": [],
+  "wayback": {
+    "status": "ok",
+    "paths": 0
+  },
+  "challenge": null,
+  "notFound": {
+    "path": "/a7cebb7941569f5e785090bf7658d069/",
+    "status": 302,
+    "snapshot": null,
+    "text": null,
+    "location": "/"
+  },
+  "icons": {
+    "/favicon.ico": {
+      "status": 404,
+      "file": null,
+      "contentType": "text/html; charset=iso-8859-1",
+      "bytes": null
+    },
+    "/apple-touch-icon.png": {
+      "status": 404,
+      "file": null,
+      "contentType": "text/html; charset=iso-8859-1",
+      "bytes": null
+    }
+  },
+  "excluded": []
+}

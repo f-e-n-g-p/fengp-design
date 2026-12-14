@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "site": "https://fengp.design",
+  "repo": null,
+  "hosting": "github-pages",
+  "startedAt": "2026-12-14T13:28:03.695Z",
+  "phase": "plan",
+  "phases": {
+    "intake": {
+      "startedAt": "2026-12-14T13:28:03.695Z",
+      "finishedAt": "2026-12-14T13:28:55.517Z",
+      "result": null
+    },
+    "capture": {
+      "startedAt": "2026-12-14T13:28:55.517Z",
+      "finishedAt": "2026-12-14T13:29:00.813Z",
+      "result": null
+    },
+    "plan": {
+      "startedAt": "2026-12-14T13:29:00.813Z",
+      "finishedAt": null,
+      "result": null
+    }
+  },
+  "decisions": [
+    {
+      "id": "d1",
+      "topic": "hosting",
+      "choice": "GitHub Pages",
+      "default": "Vercel",
+      "reason": "User requested GitHub as replacement host; public portfolio can be served as static Astro output with custom-domain support.",
+      "costIfWrong": "Redirect handling and staging are adapted manually because the kit does not automate GitHub Pages.",
+      "date": "2026-12-14"
+    }
+  ],
+  "counts": {},
+  "needsYou": [],
+  "intake": {
+    "forms": {
+      "service": "none"
+    },
+    "testAddress": null,
+    "domain": "fengp.design",
+    "hosting": "github-pages",
+    "repo": null,
+    "publicStaging": true,
+    "consent": [],
+    "keepPages": [],
+    "excludePaths": [],
+    "components": false
+  }
+}

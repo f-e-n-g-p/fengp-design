@@ -1,0 +1,4526 @@
+[
+  {
+    "url": "https://fengp.design/",
+    "path": "/",
+    "status": 200,
+    "finalUrl": "https://fengp.design/",
+    "title": "Work - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "og": {
+      "locale": "en_US",
+      "type": "website",
+      "title": "Work - FENGP",
+      "url": "https://fengp.design/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLdTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "published": "2023-12-06T12:31:58+00:00",
+    "modified": null,
+    "wordCount": 145,
+    "bodyClasses": [],
+    "images": [],
+    "iframes": [],
+    "forms": [],
+    "scripts": [
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/creative-mail-by-constant-contact/assets/js/block/submit.js?ver=1715034244",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/bluehost-wordpress-plugin/vendor/newfold-labs/wp-module-performance/build/assets/link-prefetch.min.js?ver=5.1.3",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/functions.js?ver=20150330",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://stats.wp.com/e-202651.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "module",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.documentsize.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/swiper-bundle.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/ajaxify.min.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.form.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/isotope.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/common.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      }
+    ],
+    "styles": [
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/style.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/hovers.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/mobile.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/css/swiper-bundle.min.css",
+        "inline": false
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/project/a-design-for-saas-styliamo-business-management-platform/",
+      "/project/website-redesign-for-10xdna-franke-thelen/",
+      "/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+      "/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+      "/project/the-aldi-points-retail-ux/",
+      "/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+      "/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+      "/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/"
+    ],
+    "externalLinks": [
+      "https://xhslink.com/m/AqEaBHygyXG",
+      "https://youtu.be/tCSUT4dVFaM?si=SRO_joR4Y85KI8tp",
+      "https://www.instagram.com/f.e.n.g.p/",
+      "https://fengp.myportfolio.com/ux-in-motion"
+    ],
+    "snapshot": "pages/home.html",
+    "text": "Services Industries Brand Identity Campaigns Design system Digital Design Editorial Design Illustration & Iconography Motion Graphics Packaging Design Product Design Prototyping Service Design Signage & Environmental Design Typography UIUX Web Design AI Arts&Culture Automotive Business Construction Fashion & Beauty Food & Drink Healthcare Hospitality & Leisure Manufacture Media & Entertainment Publishing Retail Tech Travel & Accommodation Styliamo Management Tool Elevating manufacturers' business management through Immersive web design Venture Capital Unveiling the sleek web redesign University of Cologne 2023 Cologne summer schools APAIE Unlock Global Horizons with Asia-pacific Association for International Education The ALDI Points Designing clearer reward interactions and improving activation behavior within ALDI Nord's loyalty ecosystem. Stellantis/Groupe PSA Implementing new features into the Peugeot's automotive HMI design system UX in Motion - EV HMI A study between motion and visual attention in automotive HMI AR camera Capturing Tomorrow: Unveiling the Futuristic Flair of AR",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/",
+            "url": "https://fengp.design/",
+            "name": "Work - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-06T12:31:58+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2F",
+        "type": "application/json+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2F&format=xml",
+        "type": "text/xml+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/wp/v2/pages/19",
+        "type": "application/json",
+        "hreflang": null
+      }
+    ],
+    "shortlink": "/",
+    "foundBy": [
+      "sitemap",
+      "rest",
+      "crawl"
+    ]
+  },
+  {
+    "url": "https://fengp.design/about/",
+    "path": "/about/",
+    "status": 200,
+    "finalUrl": "https://fengp.design/about/",
+    "title": "About - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/about/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "About - FENGP",
+      "url": "https://fengp.design/about/",
+      "site_name": "FENGP",
+      "image": "https://fengp.design/wp-content/uploads/2023/12/IMG_1564-2-2.png"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLdTypes": [
+      "WebPage",
+      "ImageObject",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "published": "2023-12-06T12:26:22+00:00",
+    "modified": "2026-05-24T17:43:17+00:00",
+    "wordCount": 133,
+    "bodyClasses": [],
+    "images": [
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/IMG_1564-2-2.png",
+        "srcset": null,
+        "alt": "",
+        "width": 1392,
+        "height": 772,
+        "lazy": false
+      }
+    ],
+    "iframes": [],
+    "forms": [],
+    "scripts": [
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/creative-mail-by-constant-contact/assets/js/block/submit.js?ver=1715034244",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/bluehost-wordpress-plugin/vendor/newfold-labs/wp-module-performance/build/assets/link-prefetch.min.js?ver=5.1.3",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/functions.js?ver=20150330",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://stats.wp.com/e-202651.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "module",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.documentsize.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/swiper-bundle.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/ajaxify.min.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.form.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/isotope.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/common.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      }
+    ],
+    "styles": [
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/style.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/hovers.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/mobile.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/css/swiper-bundle.min.css",
+        "inline": false
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about/",
+      "/contact/"
+    ],
+    "externalLinks": [
+      "https://xhslink.com/m/AqEaBHygyXG",
+      "https://youtu.be/tCSUT4dVFaM?si=SRO_joR4Y85KI8tp",
+      "https://www.instagram.com/f.e.n.g.p/",
+      "https://fengp.myportfolio.com/ux-in-motion"
+    ],
+    "snapshot": "pages/about.html",
+    "text": "Your design Swiss Army Knife Hi, nice to meet you! I'm Ping Feng , a Senior Product Designer based in Köln. With 8+ years of experience across retail ecosystems, enterprise, automotive, and SaaS products, I specialize in designing scalable digital systems that bridge business strategy, operational complexity, and human-centered interaction. I'm not your average designer, this is what I was built-up for: 🌟 Product & Service Design Retail Ecosystems, Enterprise platforms, SaaS workflows, and scalable UX systems 🌟 Automotive & Future Mobility AI-enhanced HMI, V2X interaction, and motion-driven interfaces 🌟 Motion & Interactive Prototyping Behavioral interaction design, motion systems, and experience prototyping 🌟 Design Systems & Implementation Scalable UI architecture, accessibility, and implementation-aware workflows 🌟 Motion & Visual Design Bring strong visual sensitivity and motion craftsmanship. Let's elevate your project and business together!",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/about/",
+            "url": "https://fengp.design/about/",
+            "name": "About - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "primaryImageOfPage": {
+              "@id": "https://fengp.design/about/#primaryimage"
+            },
+            "image": {
+              "@id": "https://fengp.design/about/#primaryimage"
+            },
+            "thumbnailUrl": "https://fengp.design/wp-content/uploads/2023/12/IMG_1564-2-2.png",
+            "datePublished": "2023-12-06T12:26:22+00:00",
+            "dateModified": "2026-05-24T17:43:17+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/about/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/about/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://fengp.design/about/#primaryimage",
+            "url": "https://fengp.design/wp-content/uploads/2023/12/IMG_1564-2-2.png",
+            "contentUrl": "https://fengp.design/wp-content/uploads/2023/12/IMG_1564-2-2.png",
+            "width": 1392,
+            "height": 772
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/about/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "About"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fabout%2F",
+        "type": "application/json+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fabout%2F&format=xml",
+        "type": "text/xml+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/wp/v2/pages/6",
+        "type": "application/json",
+        "hreflang": null
+      }
+    ],
+    "shortlink": "/?p=6",
+    "foundBy": [
+      "sitemap",
+      "rest",
+      "crawl"
+    ]
+  },
+  {
+    "url": "https://fengp.design/contact/",
+    "path": "/contact/",
+    "status": 200,
+    "finalUrl": "https://fengp.design/contact/",
+    "title": "Contact - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/contact/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "Contact - FENGP",
+      "url": "https://fengp.design/contact/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLdTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "published": "2023-12-06T12:26:22+00:00",
+    "modified": "2026-12-13T14:05:21+00:00",
+    "wordCount": 45,
+    "bodyClasses": [],
+    "images": [],
+    "iframes": [],
+    "forms": [],
+    "scripts": [
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/creative-mail-by-constant-contact/assets/js/block/submit.js?ver=1715034244",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/bluehost-wordpress-plugin/vendor/newfold-labs/wp-module-performance/build/assets/link-prefetch.min.js?ver=5.1.3",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/functions.js?ver=20150330",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://stats.wp.com/e-202651.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "module",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.documentsize.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/swiper-bundle.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/ajaxify.min.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.form.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/isotope.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/common.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      }
+    ],
+    "styles": [
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/style.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/hovers.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/mobile.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/css/swiper-bundle.min.css",
+        "inline": false
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/contact/%22f.e.n.g.p@outlook.com%22%22",
+      "/contact/%22//www.instagram.com/f.e.n.g.p.design/%22%22",
+      "/contact/%22//www.linkedin.com/in/fengping/%22%22"
+    ],
+    "externalLinks": [
+      "https://xhslink.com/m/AqEaBHygyXG",
+      "https://youtu.be/tCSUT4dVFaM?si=SRO_joR4Y85KI8tp",
+      "https://www.instagram.com/f.e.n.g.p/",
+      "https://fengp.myportfolio.com/ux-in-motion"
+    ],
+    "snapshot": "pages/contact.html",
+    "text": "Let's build something thoughtful! 💫 Ping Feng Art direction + Product Design I'd love to hear from you! Whether you're building enterprise platforms, mobility experiences, AI-driven tools, or motion-rich digital products — feel free to reach out. Inquiries & Commissions f.e.n.g.p@outlook.com 🤳 Instagram 💼 LinkedIn",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/contact/",
+            "url": "https://fengp.design/contact/",
+            "name": "Contact - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-06T12:26:22+00:00",
+            "dateModified": "2026-12-13T14:05:21+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/contact/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/contact/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/contact/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Contact"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fcontact%2F",
+        "type": "application/json+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fcontact%2F&format=xml",
+        "type": "text/xml+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/wp/v2/pages/7",
+        "type": "application/json",
+        "hreflang": null
+      }
+    ],
+    "shortlink": "/?p=7",
+    "foundBy": [
+      "sitemap",
+      "rest",
+      "crawl"
+    ]
+  },
+  {
+    "url": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/",
+    "path": "/project/a-design-for-saas-styliamo-business-management-platform/",
+    "status": 200,
+    "finalUrl": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/",
+    "title": "Styliamo Management Tool - FENGPFENGP",
+    "description": "A UIUX design project for company's business clients website: AI-Powered Print-on-Demand Platform for Manufacturers",
+    "canonical": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "Styliamo Management Tool - FENGP",
+      "description": "A UIUX design project for company's business clients website: AI-Powered Print-on-Demand Platform for Manufacturers",
+      "url": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "label1": "Est. reading time",
+      "data1": "1 minute"
+    },
+    "jsonLdTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "published": "2023-12-06T12:31:59+00:00",
+    "modified": "2023-12-11T17:54:16+00:00",
+    "wordCount": 238,
+    "bodyClasses": [],
+    "images": [
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-408.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/ui-component2-1.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-415.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-416.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/sum-showcase-2.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-409.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Comp-1_00000-1.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      }
+    ],
+    "iframes": [],
+    "forms": [],
+    "scripts": [
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/creative-mail-by-constant-contact/assets/js/block/submit.js?ver=1715034244",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/bluehost-wordpress-plugin/vendor/newfold-labs/wp-module-performance/build/assets/link-prefetch.min.js?ver=5.1.3",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/functions.js?ver=20150330",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://stats.wp.com/e-202651.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "module",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.documentsize.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/swiper-bundle.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/ajaxify.min.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.form.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/isotope.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/common.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      }
+    ],
+    "styles": [
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/style.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/hovers.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/mobile.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/css/swiper-bundle.min.css",
+        "inline": false
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/?service=digital-design",
+      "/?service=uiux",
+      "/?service=web-design",
+      "/?industry=ai",
+      "/?industry=business",
+      "/?industry=manufacture",
+      "/?industry=retail",
+      "/project/the-aldi-points-retail-ux/",
+      "/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+      "/project/website-redesign-for-10xdna-franke-thelen/",
+      "/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+      "/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/"
+    ],
+    "externalLinks": [
+      "https://xhslink.com/m/AqEaBHygyXG",
+      "https://youtu.be/tCSUT4dVFaM?si=SRO_joR4Y85KI8tp",
+      "https://www.instagram.com/f.e.n.g.p/",
+      "https://fengp.myportfolio.com/ux-in-motion",
+      "https://www.linkedin.com/company/styliamo-com/about/"
+    ],
+    "snapshot": "pages/project__a-design-for-saas-styliamo-business-management-platform.html",
+    "text": "Styliamo Management Tool Web design for an AI-powered print-on-demand solution Client Styliamo Services Digital Design UIUX Web Design Industry AI Business Manufacture Retail Rising transparency and efficiency back to the business! Styliamo is an AI-powered Print-on-demand solution company based in Germany. It specialised in digital print with high-res designs, Web2Print technology, catering a diverse marketplace, fostering sustainability and efficiency. Among its clients are manufacturers, they provide 3D models of their products by using Styliamo's AI-powered 3D editor and manage their sales and billings via Styliamo's online business management platform. Engaged to enhance Styliamo's SAAS platform, my focus centered on optimizing service structure for user-friendliness and clarity. The redesign involved an in-depth UX approach, encompassing the website audit, features optimisation, and streamline user flow. To achieve this, micro-interaction methodology were frequently used. As the design progressed, I seamlessly incorporated brand colors and shapes to enhance its overall harmony, ensuring that it served as a complementary rather than disparate service to Styliamo. Client Styliamo Services Digital Design UIUX Web Design Industry AI Business Manufacture Retail You may also like... The ALDI Points Designing clearer reward interactions and improving activation behavior within ALDI Nord's loyalty ecosystem. UX in Motion - EV HMI A study between motion and visual attention in automotive HMI Venture Capital Unveiling the sleek web redesign Stellantis/Groupe PSA Implementing new features into the Peugeot's automotive HMI design system APAIE Unlock Global Horizons with Asia-pacific Association for International Education",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/",
+            "url": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/",
+            "name": "Styliamo Management Tool - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-06T12:31:59+00:00",
+            "dateModified": "2023-12-11T17:54:16+00:00",
+            "description": "A UIUX design project for company's business clients website: AI-Powered Print-on-Demand Platform for Manufacturers",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/a-design-for-saas-styliamo-business-management-platform/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Styliamo Management Tool"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fa-design-for-saas-styliamo-business-management-platform%2F",
+        "type": "application/json+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fa-design-for-saas-styliamo-business-management-platform%2F&format=xml",
+        "type": "text/xml+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/wp/v2/project/20",
+        "type": "application/json",
+        "hreflang": null
+      }
+    ],
+    "shortlink": "/?p=20",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "url": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+    "path": "/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+    "status": 200,
+    "finalUrl": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+    "title": "AR camera - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "AR camera - FENGP",
+      "description": "Embark on a journey of innovation as I unveil the project – a brief yet impactful venture into the world of camera UI design. In this concise exploration, I’ve meticulously crafted an augmented reality camera interface that promises a seamless and intuitive experience.",
+      "url": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLdTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "published": "2023-12-06T12:32:20+00:00",
+    "modified": "2023-12-11T17:51:22+00:00",
+    "wordCount": 95,
+    "bodyClasses": [],
+    "images": [
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-212.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-213.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-214.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-215.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      }
+    ],
+    "iframes": [],
+    "forms": [],
+    "scripts": [
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/creative-mail-by-constant-contact/assets/js/block/submit.js?ver=1715034244",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/bluehost-wordpress-plugin/vendor/newfold-labs/wp-module-performance/build/assets/link-prefetch.min.js?ver=5.1.3",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/functions.js?ver=20150330",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://stats.wp.com/e-202651.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "module",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.documentsize.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/swiper-bundle.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/ajaxify.min.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.form.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/isotope.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/common.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      }
+    ],
+    "styles": [
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/style.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/hovers.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/mobile.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/css/swiper-bundle.min.css",
+        "inline": false
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/?service=digital-design",
+      "/?service=motion-graphics",
+      "/?service=uiux",
+      "/?industry=fashion-beauty",
+      "/?industry=hospitality-leisure",
+      "/?industry=media-entertainment"
+    ],
+    "externalLinks": [
+      "https://xhslink.com/m/AqEaBHygyXG",
+      "https://youtu.be/tCSUT4dVFaM?si=SRO_joR4Y85KI8tp",
+      "https://www.instagram.com/f.e.n.g.p/",
+      "https://fengp.myportfolio.com/ux-in-motion"
+    ],
+    "snapshot": "pages/project__mobile-app-ar-camera-for-fashion-and-leisure-styliamo.html",
+    "text": "AR camera Capturing Tomorrow: Unveiling the Futuristic Flair of AR Client Styliamo Services Digital Design Motion Graphics UIUX Industry Fashion & Beauty Hospitality & Leisure Media & Entertainment Immerse Yourself in Seamless Creativity ;) Embark on a journey of innovation as I unveil the project – a brief yet impactful venture into the world of camera UI design. In this concise exploration, I've meticulously crafted an augmented reality camera interface that promises a seamless and intuitive experience. Client Styliamo Services Digital Design Motion Graphics UIUX Industry Fashion & Beauty Hospitality & Leisure Media & Entertainment",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+            "url": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+            "name": "AR camera - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-06T12:32:20+00:00",
+            "dateModified": "2023-12-11T17:51:22+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "AR camera"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fmobile-app-ar-camera-for-fashion-and-leisure-styliamo%2F",
+        "type": "application/json+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fmobile-app-ar-camera-for-fashion-and-leisure-styliamo%2F&format=xml",
+        "type": "text/xml+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/wp/v2/project/35",
+        "type": "application/json",
+        "hreflang": null
+      }
+    ],
+    "shortlink": "/?p=35",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "url": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+    "path": "/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+    "status": 200,
+    "finalUrl": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+    "title": "APAIE - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "APAIE - FENGP",
+      "description": "The University of Cologne’s International Office actively participated in the Asia-Pacific Association for International Education, aiming to boost its global influence and recognition. The core values of internationalism, modernity, and transparency serve as the bedrock for guiding all visual elements, shaping a narrative that resonates across diverse audiences.",
+      "url": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLdTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "published": "2023-12-11T22:55:25+00:00",
+    "modified": "2023-12-29T12:53:25+00:00",
+    "wordCount": 132,
+    "bodyClasses": [],
+    "images": [
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-486.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-487.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-485.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-484.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-491.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-489.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      }
+    ],
+    "iframes": [],
+    "forms": [],
+    "scripts": [
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/creative-mail-by-constant-contact/assets/js/block/submit.js?ver=1715034244",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/bluehost-wordpress-plugin/vendor/newfold-labs/wp-module-performance/build/assets/link-prefetch.min.js?ver=5.1.3",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/functions.js?ver=20150330",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://stats.wp.com/e-202651.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "module",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.documentsize.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/swiper-bundle.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/ajaxify.min.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.form.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/isotope.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/common.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      }
+    ],
+    "styles": [
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/style.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/hovers.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/mobile.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/css/swiper-bundle.min.css",
+        "inline": false
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/?service=brand-identity",
+      "/?service=editorial-design",
+      "/?service=typography",
+      "/?industry=artsculture",
+      "/?industry=business",
+      "/?industry=publishing",
+      "/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+      "/project/a-design-for-saas-styliamo-business-management-platform/",
+      "/project/website-redesign-for-10xdna-franke-thelen/"
+    ],
+    "externalLinks": [
+      "https://xhslink.com/m/AqEaBHygyXG",
+      "https://youtu.be/tCSUT4dVFaM?si=SRO_joR4Y85KI8tp",
+      "https://www.instagram.com/f.e.n.g.p/",
+      "https://fengp.myportfolio.com/ux-in-motion"
+    ],
+    "snapshot": "pages/project__prints-design-for-asia-pacific-association-for-international-education-university-of-cologne.html",
+    "text": "APAIE Unlock Global Horizons with Asia-Pacific Association for International Education Client University of Cologne Services Brand Identity Editorial Design Typography Industry Arts&Culture Business Publishing How to tell the association International Office of University of Cologne in a direct and modern way? The University of Cologne's International Office actively participated in the Asia-Pacific Association for International Education, aiming to boost its global influence and recognition. The core values of internationalism, modernity, and transparency serve as the bedrock for guiding all visual elements, shaping a narrative that resonates across diverse audiences. Client University of Cologne Services Brand Identity Editorial Design Typography Industry Arts&Culture Business Publishing You may also like... University of Cologne 2023 Cologne summer schools Styliamo Management Tool Elevating manufacturers' business management through Immersive web design Venture Capital Unveiling the sleek web redesign",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+            "url": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+            "name": "APAIE - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-11T22:55:25+00:00",
+            "dateModified": "2023-12-29T12:53:25+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "APAIE"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fprints-design-for-asia-pacific-association-for-international-education-university-of-cologne%2F",
+        "type": "application/json+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fprints-design-for-asia-pacific-association-for-international-education-university-of-cologne%2F&format=xml",
+        "type": "text/xml+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/wp/v2/project/204",
+        "type": "application/json",
+        "hreflang": null
+      }
+    ],
+    "shortlink": "/?p=204",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "url": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+    "path": "/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+    "status": 200,
+    "finalUrl": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+    "title": "Stellantis/Groupe PSA - FENGPFENGP",
+    "description": "The automotive HMI design for Stellantis, formerly named as Groupe PSA, PSA Peugeot Citroën. Implementing new V2X features into the Design system.",
+    "canonical": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "Stellantis/Groupe PSA - FENGP",
+      "description": "The automotive HMI design for Stellantis, formerly named as Groupe PSA, PSA Peugeot Citroën. Implementing new V2X features into the Design system.",
+      "url": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "label1": "Est. reading time",
+      "data1": "1 minute"
+    },
+    "jsonLdTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "published": "2023-12-06T12:32:11+00:00",
+    "modified": "2023-12-11T19:47:57+00:00",
+    "wordCount": 220,
+    "bodyClasses": [],
+    "images": [
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/IMG_0779-1.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/ux-text-001.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/ux-text-001.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-426.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Group-415.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Group-422.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-430.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Group-423.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      }
+    ],
+    "iframes": [],
+    "forms": [],
+    "scripts": [
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/creative-mail-by-constant-contact/assets/js/block/submit.js?ver=1715034244",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/bluehost-wordpress-plugin/vendor/newfold-labs/wp-module-performance/build/assets/link-prefetch.min.js?ver=5.1.3",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/functions.js?ver=20150330",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://stats.wp.com/e-202651.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "module",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.documentsize.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/swiper-bundle.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/ajaxify.min.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.form.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/isotope.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/common.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      }
+    ],
+    "styles": [
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/style.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/hovers.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/mobile.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/css/swiper-bundle.min.css",
+        "inline": false
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/?service=design-system",
+      "/?service=motion-graphics",
+      "/?service=prototyping",
+      "/?service=uiux",
+      "/?industry=automotive",
+      "/?industry=manufacture",
+      "/?industry=tech",
+      "/project/website-redesign-for-10xdna-franke-thelen/",
+      "/project/a-design-for-saas-styliamo-business-management-platform/",
+      "/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/"
+    ],
+    "externalLinks": [
+      "https://xhslink.com/m/AqEaBHygyXG",
+      "https://youtu.be/tCSUT4dVFaM?si=SRO_joR4Y85KI8tp",
+      "https://www.instagram.com/f.e.n.g.p/",
+      "https://fengp.myportfolio.com/ux-in-motion",
+      "https://www.stellantis.com/en",
+      "https://en.wikipedia.org/wiki/PSA_Group",
+      "https://www.peugeot.com/en/",
+      "https://www.citroen.com/en",
+      "https://www.dsautomobiles.com/en/home.html",
+      "https://www.opel.com/",
+      "https://www.vauxhall.co.uk/"
+    ],
+    "snapshot": "pages/project__stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system.html",
+    "text": "Stellantis/Groupe PSA Automotive HMI design - V2X features - Peugeot Client Stellantis(Groupe PSA) Services Design system Motion Graphics Prototyping UIUX Industry Automotive Manufacture Tech Bridging Novelty and Consistency Stellantis , formerly known as Groupe PSA , or PSA Peugeot Citroën, is a French multinational automotive manufacturing company which produced automobiles and motorcycles under the Peugeot , Citroën , DS , Opel and Vauxhall brands. While working at Groupe PSA in Shanghai, I embarked on a research-oriented design project titled \" UX of EV in V2X environment with the enhancement of AI \". The primary objective of this project was to seamlessly integrate Vehicle-to-Everything(V2X) functionalities into the existing design system, with a forward-looking vision of envisioning the Electric Autonomous Driving landscapes in China for the upcoming 3-5 years. I was fully responsible for this project, and my role as a UIUX designer tackled on the conduction of semi-structured workshops with target users, data analysis, user flow/interaction design, features UI design and design system enhancement, motion and interactive prototype creation. Client Stellantis(Groupe PSA) Services Design system Motion Graphics Prototyping UIUX Industry Automotive Manufacture Tech You may also like... Venture Capital Unveiling the sleek web redesign Styliamo Management Tool Elevating manufacturers' business management through Immersive web design UX in Motion - EV HMI A study between motion and visual attention in automotive HMI",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+            "url": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+            "name": "Stellantis/Groupe PSA - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-06T12:32:11+00:00",
+            "dateModified": "2023-12-11T19:47:57+00:00",
+            "description": "The automotive HMI design for Stellantis, formerly named as Groupe PSA, PSA Peugeot Citroën. Implementing new V2X features into the Design system.",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Stellantis/Groupe PSA"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fstellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system%2F",
+        "type": "application/json+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fstellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system%2F&format=xml",
+        "type": "text/xml+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/wp/v2/project/27",
+        "type": "application/json",
+        "hreflang": null
+      }
+    ],
+    "shortlink": "/?p=27",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "url": "https://fengp.design/project/the-aldi-points-retail-ux/",
+    "path": "/project/the-aldi-points-retail-ux/",
+    "status": 200,
+    "finalUrl": "https://fengp.design/project/the-aldi-points-retail-ux/",
+    "title": "The ALDI Points - FENGPFENGP",
+    "description": "Designing clearer reward UX interactions and improving activation behavior within ALDI Nord’s loyalty ecosystem.",
+    "canonical": "https://fengp.design/project/the-aldi-points-retail-ux/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "The ALDI Points - FENGP",
+      "description": "Designing clearer reward UX interactions and improving activation behavior within ALDI Nord’s loyalty ecosystem.",
+      "url": "https://fengp.design/project/the-aldi-points-retail-ux/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "label1": "Est. reading time",
+      "data1": "1 minute"
+    },
+    "jsonLdTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "published": "2026-05-24T18:33:18+00:00",
+    "modified": "2026-05-24T19:27:17+00:00",
+    "wordCount": 144,
+    "bodyClasses": [],
+    "images": [
+      {
+        "src": "https://fengp.design/wp-content/uploads/2026/05/795-scaled.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2026/05/796.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2026/05/797-scaled.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2026/05/798-scaled.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2026/05/799-scaled.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2026/05/800-scaled.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2026/05/801-scaled.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2026/05/802-scaled.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2026/05/803-scaled.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2026/05/cover-scaled.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      }
+    ],
+    "iframes": [],
+    "forms": [],
+    "scripts": [
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/creative-mail-by-constant-contact/assets/js/block/submit.js?ver=1715034244",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/bluehost-wordpress-plugin/vendor/newfold-labs/wp-module-performance/build/assets/link-prefetch.min.js?ver=5.1.3",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/functions.js?ver=20150330",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://stats.wp.com/e-202651.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "module",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.documentsize.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/swiper-bundle.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/ajaxify.min.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.form.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/isotope.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/common.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      }
+    ],
+    "styles": [
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/style.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/hovers.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/mobile.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/css/swiper-bundle.min.css",
+        "inline": false
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/?service=digital-design",
+      "/?service=uiux",
+      "/?industry=food-drink",
+      "/?industry=retail",
+      "/project/a-design-for-saas-styliamo-business-management-platform/"
+    ],
+    "externalLinks": [
+      "https://xhslink.com/m/AqEaBHygyXG",
+      "https://youtu.be/tCSUT4dVFaM?si=SRO_joR4Y85KI8tp",
+      "https://www.instagram.com/f.e.n.g.p/",
+      "https://fengp.myportfolio.com/ux-in-motion"
+    ],
+    "snapshot": "pages/project__the-aldi-points-retail-ux.html",
+    "text": "The ALDI Points Reframing Retail Loyalty Through Behavioral UX Client ALDI Nord Customer App Services Digital Design UIUX Industry Food & Drink Retail Role: Product Designer Platform: Mobile loyalty ecosystem Scope: Loyalty UX, engagement flows, information architecture ALDI Nord launched a regional rollout of ALDI Points in summer 2024 in Belgium, a retail loyalty ecosystem focused on points collection, coupons activation, and customer engagement. During the first go-live phase, behavioral analytics revealed that bonus and rewards activation rates were performing below expectations. Although users technically understood the system, key loyalty actions lacked: - clear hierarchy - behavioral guidance - interaction continuity - and contextual visibility The challenge was not feature availability — but engagement orchestration. Client ALDI Nord Customer App Services Digital Design UIUX Industry Food & Drink Retail You may also like... Styliamo Management Tool Elevating manufacturers' business management through Immersive web design",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/the-aldi-points-retail-ux/",
+            "url": "https://fengp.design/project/the-aldi-points-retail-ux/",
+            "name": "The ALDI Points - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2026-05-24T18:33:18+00:00",
+            "dateModified": "2026-05-24T19:27:17+00:00",
+            "description": "Designing clearer reward UX interactions and improving activation behavior within ALDI Nord’s loyalty ecosystem.",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/the-aldi-points-retail-ux/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/the-aldi-points-retail-ux/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/the-aldi-points-retail-ux/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "The ALDI Points"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fthe-aldi-points-retail-ux%2F",
+        "type": "application/json+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fthe-aldi-points-retail-ux%2F&format=xml",
+        "type": "text/xml+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/wp/v2/project/243",
+        "type": "application/json",
+        "hreflang": null
+      }
+    ],
+    "shortlink": "/?p=243",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "url": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+    "path": "/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+    "status": 200,
+    "finalUrl": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+    "title": "UX in Motion - EV HMI - FENGPFENGP",
+    "description": "A research-based design project that investigates motion-visual attention relationship to bridge design gaps in Automotive design system",
+    "canonical": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "UX in Motion - EV HMI - FENGP",
+      "description": "A research-based design project that investigates motion-visual attention relationship to bridge design gaps in Automotive design system",
+      "url": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "label1": "Est. reading time",
+      "data1": "1 minute"
+    },
+    "jsonLdTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "published": "2023-12-06T12:32:12+00:00",
+    "modified": "2026-02-14T18:33:22+00:00",
+    "wordCount": 207,
+    "bodyClasses": [],
+    "images": [
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-18.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-437.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-438.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-439.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-440.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-441.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/ux-in-motion-user-test.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-443.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-444.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Screenshot-2023-12-08-at-16.57.18-e1702051121873.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Screenshot-2023-12-08-at-17.09.47-e1702051853343.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Screenshot-2023-12-08-at-17.15.33-e1702052278405.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Screenshot-2023-12-08-at-17.14.52-e1702052338587.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      }
+    ],
+    "iframes": [],
+    "forms": [],
+    "scripts": [
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/creative-mail-by-constant-contact/assets/js/block/submit.js?ver=1715034244",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/bluehost-wordpress-plugin/vendor/newfold-labs/wp-module-performance/build/assets/link-prefetch.min.js?ver=5.1.3",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/functions.js?ver=20150330",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://stats.wp.com/e-202651.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "module",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.documentsize.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/swiper-bundle.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/ajaxify.min.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.form.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/isotope.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/common.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      }
+    ],
+    "styles": [
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/style.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/hovers.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/mobile.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/css/swiper-bundle.min.css",
+        "inline": false
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/?service=digital-design",
+      "/?service=motion-graphics",
+      "/?service=prototyping",
+      "/?service=uiux",
+      "/?industry=automotive",
+      "/?industry=manufacture",
+      "/project/a-design-for-saas-styliamo-business-management-platform/",
+      "/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/"
+    ],
+    "externalLinks": [
+      "https://xhslink.com/m/AqEaBHygyXG",
+      "https://youtu.be/tCSUT4dVFaM?si=SRO_joR4Y85KI8tp",
+      "https://www.instagram.com/f.e.n.g.p/",
+      "https://fengp.myportfolio.com/ux-in-motion",
+      "https://www.opel.de/",
+      "https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc"
+    ],
+    "snapshot": "pages/project__ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests.html",
+    "text": "UX in Motion - EV HMI A study between motion and visual attention in automotive HMI Client Master thesis inspired by UI/UX experience at Opel Services Digital Design Motion Graphics Prototyping UIUX Industry Automotive Manufacture Attention is the key! Inspired by the UI/UX working experience at Opel , I started this research-based design project which served as my master degree project in Germany. The goal was to seek tangible motion design guidance as opposed to the motion design insufficiency and ambiguity in automotive HMI . 12 novel motion principles introduced by Issara were used in this project. An eye tracker was also used for the data collection during user test. The mechanism of visual attention was discussed and its relationship with the 12 novel motion principles were found. Three motion rankings revealing the strength towards different attentional sub-processed were used in this Electric Vehicle's HMI design project. Wanna check out the in-depth UX research and UI design process? Click here . Client Master thesis inspired by UI/UX experience at Opel Services Digital Design Motion Graphics Prototyping UIUX Industry Automotive Manufacture You may also like... Styliamo Management Tool Elevating manufacturers' business management through Immersive web design Stellantis/Groupe PSA Implementing new features into the Peugeot's automotive HMI design system",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+            "url": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+            "name": "UX in Motion - EV HMI - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-06T12:32:12+00:00",
+            "dateModified": "2026-02-14T18:33:22+00:00",
+            "description": "A research-based design project that investigates motion-visual attention relationship to bridge design gaps in Automotive design system",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "UX in Motion &#8211; EV HMI"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests%2F",
+        "type": "application/json+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests%2F&format=xml",
+        "type": "text/xml+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/wp/v2/project/29",
+        "type": "application/json",
+        "hreflang": null
+      }
+    ],
+    "shortlink": "/?p=29",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "url": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+    "path": "/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+    "status": 200,
+    "finalUrl": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+    "title": "University of Cologne - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "University of Cologne - FENGP",
+      "description": "The project Cologne Summer Schools is situated at Division International Affairs of the University of Cologne and coordinates Winter, Spring and Summer Schools taking place at the Unviersity of Cologne and abroad. Taking the idea of cultural dynamic, i created the posts together with their animated posts for both offline and online publications.",
+      "url": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLdTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "published": "2023-12-11T18:30:37+00:00",
+    "modified": "2023-12-11T23:13:21+00:00",
+    "wordCount": 113,
+    "bodyClasses": [],
+    "images": [
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/A2_GIF1-1.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-469.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/A2_GIF3.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/A2_GIF4.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/A2_GIF2.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Screenshot-2023-12-11-at-23.42.17-e1702334686880.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Screenshot-2023-12-11-at-23.42.41-e1702334791534.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Screenshot-2023-12-11-at-23.42.30-e1702334939454.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      }
+    ],
+    "iframes": [],
+    "forms": [],
+    "scripts": [
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/creative-mail-by-constant-contact/assets/js/block/submit.js?ver=1715034244",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/bluehost-wordpress-plugin/vendor/newfold-labs/wp-module-performance/build/assets/link-prefetch.min.js?ver=5.1.3",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/functions.js?ver=20150330",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://stats.wp.com/e-202651.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "module",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.documentsize.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/swiper-bundle.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/ajaxify.min.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.form.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/isotope.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/common.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      }
+    ],
+    "styles": [
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/style.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/hovers.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/mobile.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/css/swiper-bundle.min.css",
+        "inline": false
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/?service=digital-design",
+      "/?service=editorial-design",
+      "/?service=motion-graphics",
+      "/?service=typography",
+      "/?industry=artsculture",
+      "/?industry=publishing",
+      "/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/"
+    ],
+    "externalLinks": [
+      "https://xhslink.com/m/AqEaBHygyXG",
+      "https://youtu.be/tCSUT4dVFaM?si=SRO_joR4Y85KI8tp",
+      "https://www.instagram.com/f.e.n.g.p/",
+      "https://fengp.myportfolio.com/ux-in-motion"
+    ],
+    "snapshot": "pages/project__visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office.html",
+    "text": "University of Cologne 2023 Cologne summer schools Client University of Cologne Services Digital Design Editorial Design Motion Graphics Typography Industry Arts&Culture Publishing A Dynamic Visual Experience by the University of Cologne The project Cologne Summer Schools is situated at Division International Affairs of the University of Cologne and coordinates Winter, Spring and Summer Schools taking place at the Unviersity of Cologne and abroad. Taking the idea of cultural dynamic, i created the posts together with their animated posts for both offline and online publications. Client University of Cologne Services Digital Design Editorial Design Motion Graphics Typography Industry Arts&Culture Publishing You may also like... APAIE Unlock Global Horizons with Asia-pacific Association for International Education",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+            "url": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+            "name": "University of Cologne - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-11T18:30:37+00:00",
+            "dateModified": "2023-12-11T23:13:21+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "University of Cologne"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fvisual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office%2F",
+        "type": "application/json+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fvisual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office%2F&format=xml",
+        "type": "text/xml+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/wp/v2/project/185",
+        "type": "application/json",
+        "hreflang": null
+      }
+    ],
+    "shortlink": "/?p=185",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  },
+  {
+    "url": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/",
+    "path": "/project/website-redesign-for-10xdna-franke-thelen/",
+    "status": 200,
+    "finalUrl": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/",
+    "title": "Venture Capital - FENGPFENGP",
+    "description": null,
+    "canonical": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "lang": "en-US",
+    "h1": [],
+    "h2": [],
+    "h3": [],
+    "og": {
+      "locale": "en_US",
+      "type": "article",
+      "title": "Venture Capital - FENGP",
+      "description": "The 10xDNA Capital Partners GmbH is an investment team initiated by Frank Thelen with a focus on disruptive technologies. I was asked to initiate a redesign for their website. Its previous website did not reflect its forward-thinking nature and future goals. As it enters its next phase, there were specific shifts to manage. In addition […]",
+      "url": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/",
+      "site_name": "FENGP"
+    },
+    "twitter": {
+      "card": "summary_large_image"
+    },
+    "jsonLdTypes": [
+      "WebPage",
+      "BreadcrumbList",
+      "WebSite"
+    ],
+    "published": "2023-12-09T10:40:49+00:00",
+    "modified": "2023-12-14T17:54:48+00:00",
+    "wordCount": 188,
+    "bodyClasses": [],
+    "images": [
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-561.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/10xdna-mg-1-001.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/10xdna-mg2-001-new.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-58.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      },
+      {
+        "src": "https://fengp.design/wp-content/uploads/2023/12/Frame-38.png",
+        "srcset": null,
+        "alt": null,
+        "width": null,
+        "height": null,
+        "lazy": false
+      }
+    ],
+    "iframes": [],
+    "forms": [],
+    "scripts": [
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/creative-mail-by-constant-contact/assets/js/block/submit.js?ver=1715034244",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/plugins/bluehost-wordpress-plugin/vendor/newfold-labs/wp-module-performance/build/assets/link-prefetch.min.js?ver=5.1.3",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/functions.js?ver=20150330",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://stats.wp.com/e-202651.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": null,
+        "inline": true,
+        "kind": "module",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.documentsize.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/swiper-bundle.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/ajaxify.min.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/jquery.form.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/isotope.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      },
+      {
+        "src": "https://fengp.design/wp-content/themes/heystudio-1/js/common.js",
+        "inline": false,
+        "kind": "script",
+        "vendor": "other",
+        "id": null
+      }
+    ],
+    "styles": [
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/style.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/hovers.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/mobile.css",
+        "inline": false
+      },
+      {
+        "href": "https://fengp.design/wp-content/themes/heystudio-1/css/swiper-bundle.min.css",
+        "inline": false
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      },
+      {
+        "href": null,
+        "inline": true
+      }
+    ],
+    "internalLinks": [
+      "/",
+      "/about/",
+      "/contact/",
+      "/?service=campaigns",
+      "/?service=digital-design",
+      "/?service=uiux",
+      "/?service=web-design",
+      "/?industry=business",
+      "/?industry=tech",
+      "/project/a-design-for-saas-styliamo-business-management-platform/",
+      "/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+      "/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/"
+    ],
+    "externalLinks": [
+      "https://xhslink.com/m/AqEaBHygyXG",
+      "https://youtu.be/tCSUT4dVFaM?si=SRO_joR4Y85KI8tp",
+      "https://www.instagram.com/f.e.n.g.p/",
+      "https://fengp.myportfolio.com/ux-in-motion"
+    ],
+    "snapshot": "pages/project__website-redesign-for-10xdna-franke-thelen.html",
+    "text": "Venture Capital Unveiling the sleek web redesign with a focus on Accessibility Client 10xDNA / Frank Thelen Services Campaigns Digital Design UIUX Web Design Industry Business Tech Can We Achieve the Perfect Harmony of Accessibility and Modern Tech Vibes? The 10xDNA Capital Partners GmbH is an investment team initiated by Frank Thelen with a focus on disruptive technologies. I was asked to initiate a redesign for their website. Its previous website did not reflect its forward-thinking nature and future goals. As it enters its next phase, there were specific shifts to manage. In addition to its cultural attributes - technical, transparent, innovative - it's evident that it is built on its expertise and trustworthy spirit. Consequently, my redesign also ensuring meticulous attention to previously overlooked aspects of accessibility and the correction on inconsistencies within UI components. Client 10xDNA / Frank Thelen Services Campaigns Digital Design UIUX Web Design Industry Business Tech You may also like... Styliamo Management Tool Elevating manufacturers' business management through Immersive web design Stellantis/Groupe PSA Implementing new features into the Peugeot's automotive HMI design system APAIE Unlock Global Horizons with Asia-pacific Association for International Education",
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/",
+            "url": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/",
+            "name": "Venture Capital - FENGP",
+            "isPartOf": {
+              "@id": "https://fengp.design/#website"
+            },
+            "datePublished": "2023-12-09T10:40:49+00:00",
+            "dateModified": "2023-12-14T17:54:48+00:00",
+            "breadcrumb": {
+              "@id": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/#breadcrumb"
+            },
+            "inLanguage": "en-US",
+            "potentialAction": [
+              {
+                "@type": "ReadAction",
+                "target": [
+                  "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/"
+                ]
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fengp.design/project/website-redesign-for-10xdna-franke-thelen/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fengp.design/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://fengp.design/project/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Venture Capital"
+              }
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://fengp.design/#website",
+            "url": "https://fengp.design/",
+            "name": "FENGP",
+            "description": "Designing intuitive experiences for complex systems",
+            "potentialAction": [
+              {
+                "@type": "SearchAction",
+                "target": {
+                  "@type": "EntryPoint",
+                  "urlTemplate": "https://fengp.design/?s={search_term_string}"
+                },
+                "query-input": {
+                  "@type": "PropertyValueSpecification",
+                  "valueRequired": true,
+                  "valueName": "search_term_string"
+                }
+              }
+            ],
+            "inLanguage": "en-US"
+          }
+        ]
+      }
+    ],
+    "alternates": [
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fwebsite-redesign-for-10xdna-franke-thelen%2F",
+        "type": "application/json+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/oembed/1.0/embed?url=https%3A%2F%2Ffengp.design%2Fproject%2Fwebsite-redesign-for-10xdna-franke-thelen%2F&format=xml",
+        "type": "text/xml+oembed",
+        "hreflang": null
+      },
+      {
+        "href": "https://fengp.design/wp-json/wp/v2/project/137",
+        "type": "application/json",
+        "hreflang": null
+      }
+    ],
+    "shortlink": "/?p=137",
+    "foundBy": [
+      "sitemap",
+      "crawl"
+    ]
+  }
+]

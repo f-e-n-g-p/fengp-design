@@ -1,0 +1,45 @@
+[
+  {
+    "name": "template-1",
+    "signature": " | div div div div div div div div div div div div div div div div div div a br a br a br a div div div a br a div div p div div div div label span",
+    "count": 8,
+    "representative": "/project/the-aldi-points-retail-ux/",
+    "paths": [
+      "/project/a-design-for-saas-styliamo-business-management-platform/",
+      "/project/mobile-app-ar-camera-for-fashion-and-leisure-styliamo/",
+      "/project/prints-design-for-asia-pacific-association-for-international-education-university-of-cologne/",
+      "/project/stellantis-groupe-psa-uiux-project-for-automotive-hmi-and-enlarging-its-design-system/",
+      "/project/the-aldi-points-retail-ux/",
+      "/project/ux-in-motion-a-uiux-showcase-for-automotive-hmi-and-motion-design-based-on-scientific-user-tests/",
+      "/project/visual-design-for-2023-cologne-summer-school-for-university-of-colognes-international-office/",
+      "/project/website-redesign-for-10xdna-franke-thelen/"
+    ]
+  },
+  {
+    "name": "template-2",
+    "signature": " | div div div div div div span div div div span div div div div div div div div div div div div div div div div div div div div div div div div div div div div div",
+    "count": 1,
+    "representative": "/",
+    "paths": [
+      "/"
+    ]
+  },
+  {
+    "name": "template-3",
+    "signature": " | div div div div p img div div div p div h4 br b br br br br h4 strong p p h4 strong p p h4 strong p p h4 strong p p h4 strong p p p",
+    "count": 1,
+    "representative": "/about/",
+    "paths": [
+      "/about/"
+    ]
+  },
+  {
+    "name": "template-4",
+    "signature": " | div div div div div div div div p br strong p p br div p strong br a br p a br a",
+    "count": 1,
+    "representative": "/contact/",
+    "paths": [
+      "/contact/"
+    ]
+  }
+]

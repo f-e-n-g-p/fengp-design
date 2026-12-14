@@ -1,0 +1,42 @@
+[
+  {
+    "url": "https://fengp.design/author-sitemap.xml",
+    "status": 200,
+    "file": "sitemaps/author-sitemap.xml"
+  },
+  {
+    "url": "https://fengp.design/category-sitemap.xml",
+    "status": 200,
+    "file": "sitemaps/category-sitemap.xml"
+  },
+  {
+    "url": "https://fengp.design/industry-sitemap.xml",
+    "status": 200,
+    "file": "sitemaps/industry-sitemap.xml"
+  },
+  {
+    "url": "https://fengp.design/page-sitemap.xml",
+    "status": 200,
+    "file": "sitemaps/page-sitemap.xml"
+  },
+  {
+    "url": "https://fengp.design/post-sitemap.xml",
+    "status": 200,
+    "file": "sitemaps/post-sitemap.xml"
+  },
+  {
+    "url": "https://fengp.design/project-sitemap.xml",
+    "status": 200,
+    "file": "sitemaps/project-sitemap.xml"
+  },
+  {
+    "url": "https://fengp.design/service-sitemap.xml",
+    "status": 200,
+    "file": "sitemaps/service-sitemap.xml"
+  },
+  {
+    "url": "https://fengp.design/sitemap_index.xml",
+    "status": 200,
+    "file": "sitemaps/sitemap_index.xml"
+  }
+]

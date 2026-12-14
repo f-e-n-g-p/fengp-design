@@ -1,0 +1,53 @@
+[
+  {
+    "kind": "logo",
+    "url": null,
+    "file": null,
+    "status": null,
+    "note": "none (no <img> or logo <svg> inside <header> or a logo element)"
+  },
+  {
+    "kind": "favicon",
+    "url": "https://fengp.design/wp-content/uploads/2023/12/Frame-12.png",
+    "file": "assets/favicon.png",
+    "status": 200,
+    "note": null
+  },
+  {
+    "kind": "apple-touch-icon",
+    "url": "https://fengp.design/wp-content/uploads/2026/12/cropped-logo-in-rect-180x180.png",
+    "file": "assets/apple-touch-icon.png",
+    "status": 200,
+    "note": null
+  },
+  {
+    "kind": "manifest",
+    "url": null,
+    "file": null,
+    "status": null,
+    "note": "none on the site"
+  },
+  {
+    "kind": "root-icon",
+    "url": "https://fengp.design/favicon.ico",
+    "path": "/favicon.ico",
+    "file": null,
+    "status": 404,
+    "note": "live answered 404"
+  },
+  {
+    "kind": "root-icon",
+    "url": "https://fengp.design/apple-touch-icon.png",
+    "path": "/apple-touch-icon.png",
+    "file": null,
+    "status": 404,
+    "note": "live answered 404"
+  },
+  {
+    "kind": "fonts",
+    "url": null,
+    "file": null,
+    "status": null,
+    "note": "none (no @font-face src in the captured CSS)"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "mode": "repo",
+  "totals": {
+    "count": 146,
+    "bytes": 278583102,
+    "largest": 16947225
+  },
+  "reasons": [],
+  "prefix": "/wp-content/uploads/",
+  "thresholds": {
+    "maxTotal": 314572800,
+    "maxFile": 26214400,
+    "maxCount": 10000
+  },
+  "unreferencedSizes": 574
+}
